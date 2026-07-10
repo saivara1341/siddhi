@@ -1,0 +1,323 @@
+{
+    "nav": {
+        "vision": "Vision",
+        "projects": "Projects",
+        "submit": "Submit Problem",
+        "collab": "Collab",
+        "portal": "Go to Portal",
+        "getStarted": "Get Started"
+    },
+    "hero": {
+        "badge": "Next-Generation AI Solutions",
+        "transforming": "Transforming",
+        "realWorldProblems": "Real-World Problems",
+        "into": "into",
+        "aiSolutions": "AI Solutions",
+        "description": "We are a deep-tech innovation firm converting complex challenges into scalable, <0>production-ready</0> technology solutions powered by <1>AI, Generative AI, and Agentic Intelligence</1>.",
+        "ctaSubmit": "మీ సవాలును సమర్పించండి",
+        "ctaRequirements": "మీ ప్రాజెక్ట్‌ను రూపొందించండి",
+        "ctaExplore": "ప్రాజెక్ట్‌లను అన్వేషించండి",
+        "scroll": "Scroll"
+    },
+    "vision": {
+        "title": "Our Vision",
+        "subtitle": "Driving human progress through technological excellence",
+        "beyondPrototypes": "Beyond Prototypes,",
+        "intoProduction": "Into Production",
+        "visionDescription": "We identify real-world challenges and transform them into scalable, <0>production-ready</0> technology solutions—not just demos, but <0>deployable systems</0> that create lasting impact.",
+        "mission": {
+            "subtitle": "Our Mission",
+            "title": "Engineering the Future of <0>Intelligent Systems</0>",
+            "description": "At Siddhi Dynamics LLP, we believe every complex problem has a technological solution waiting to be built. Our mission is to bridge the gap between cutting-edge AI research and real-world applications, delivering systems that are not just innovative but immediately deployable and scalable.",
+            "stats": {
+                "powered": "Powered",
+                "productionReady": "Production Ready",
+                "scalable": "Scalable",
+                "autonomous": "Autonomous"
+            }
+        },
+        "features": {
+            "ai": {
+                "title": "Artificial Intelligence",
+                "description": "Deep learning models and intelligent systems that adapt and evolve to solve complex problems."
+            },
+            "genAi": {
+                "title": "Generative AI",
+                "description": "Creating new content, designs, and solutions with cutting-edge generative models."
+            },
+            "agenticAi": {
+                "title": "Agentic AI",
+                "description": "Autonomous AI agents that reason, plan, and execute complex multi-step workflows."
+            },
+            "automation": {
+                "title": "Intelligent Automation",
+                "description": "End-to-end automation that transforms operations with precision and reliability."
+            }
+        }
+    },
+    "projects": {
+        "title": "Our Products",
+        "subtitle": "Building the <0>Future</0>",
+        "description": "Explore our portfolio of <0>production-ready</0> AI platforms transforming construction, education, property management, and personal automation.",
+        "readMore": "Read More ↓",
+        "showLess": "Show Less ↑",
+        "progress": "Neural Roadmap",
+        "access": "Access Platform",
+        "waitlist": "Join Waitlist",
+        "stages": {
+            "phase1": "దశ I: ఇన్నోవేషన్ డిజైన్",
+            "phase2": "దశ II: ఆర్కిటెక్చరల్ PoC",
+            "phase3": "దశ III: కోర్ ఇంటిగ్రేషన్",
+            "phase4": "దశ IV: స్టెబిలిటీ స్కేలింగ్",
+            "phase5": "దశ V: ప్రొడక్షన్ పైలట్"
+        },
+        "statuses": {
+            "rnd": "అంతర్గత R&D",
+            "lab": "టెక్నికల్ ల్యాబ్",
+            "alpha": "ఆల్ఫా టెస్టింగ్",
+            "beta": "పబ్లిక్ బీటా",
+            "production": "యాక్టివ్ డిప్లాయ్‌మెంట్"
+        },
+        "items": {
+            "archplan": {
+                "name": "ArchPlan AI",
+                "tagline": "AI-Powered Construction Intelligence Platform",
+                "description": "A comprehensive, AI-driven platform designed to digitize and streamline the entire construction lifecycle in India. Connecting homeowners, civil engineers, architects, suppliers, and service providers within a single intelligent workflow.",
+                "features": [
+                    "AI 2D/3D Plans",
+                    "Vastu Compliance",
+                    "BOQ Generation",
+                    "Cost Estimation",
+                    "Material Marketplace",
+                    "Project Management"
+                ]
+            },
+            "nexus": {
+                "name": "Nexus Careers",
+                "tagline": "AI-Native Campus Operating System & Recruitment ERP",
+                "description": "A full-scale, AI-powered Campus Operating System unifying students, academic institutions, recruiters, and administrators into a single multi-tenant platform. Students interact through a futuristic, gamified portal.",
+                "features": [
+                    "AI Mock Interviews",
+                    "Skill-Gap Detection",
+                    "Institutional ERP",
+                    "Recruiter Portal",
+                    "Gamified Learning",
+                    "Career Analytics"
+                ]
+            },
+            "nilayam": {
+                "name": "Nilayam",
+                "tagline": "AI-Driven Property & Smart Living Platform",
+                "description": "A modern SaaS platform designed to simplify and automate the entire rental and property management lifecycle. Property owners access a centralized command center to manage properties.",
+                "features": [
+                    "AI Lease Generation",
+                    "Financial Analytics",
+                    "Tenant Portal",
+                    "Maintenance AI",
+                    "Marketing Automation",
+                    "Community Hub"
+                ]
+            },
+            "wish0": {
+                "name": "Wish-0",
+                "tagline": "Automated Occasion & Celebration Intelligence",
+                "description": "An AI-powered automation system designed to deliver personalized wishes for birthdays and all major life occasions without manual intervention.",
+                "features": [
+                    "Auto Scheduling",
+                    "Personalized Messages",
+                    "Multi-Channel Delivery",
+                    "Relationship Learning",
+                    "Emotional Intelligence",
+                    "Zero-Friction UX"
+                ]
+            },
+            "letusknow": {
+                "name": "Letusknow",
+                "tagline": "Citizen-Centric Digital Governance Platform",
+                "description": "A revolutionary citizen-centric digital governance platform designed to simplify how people access government services, understand procedures, and resolve public and personal issues.",
+                "features": [
+                    "GPS-Based Location",
+                    "Political Representatives Info",
+                    "Government Services Guide",
+                    "Department Directory",
+                    "Development Projects",
+                    "Tourism Promotion"
+                ]
+            }
+        }
+    },
+    "waitlistModal": {
+        "title": "Join the Waitlist",
+        "subtitle": "Be the first to experience <0>{{name}}</0>",
+        "successTitle": "You're on the list!",
+        "successDescription": "We'll notify you when {{name}} launches.",
+        "nameLabel": "Your Name",
+        "namePlaceholder": "Enter your name",
+        "emailLabel": "Email Address",
+        "emailPlaceholder": "Enter your email",
+        "commentLabel": "Comments/Ideas",
+        "commentOptional": "(Optional)",
+        "commentPlaceholder": "Share your specific needs, ideas, or feedback for this project...",
+        "ratingLabel": "Rate Our Idea",
+        "joinButton": "Join Waitlist",
+        "joiningButton": "Joining...",
+        "alreadyJoinedTitle": "Already Joined",
+        "alreadyJoinedDesc": "You've already joined the waitlist for this project!",
+        "missingInfoTitle": "Missing Information",
+        "missingInfoDesc": "Please fill in your name and email.",
+        "invalidEmailTitle": "Invalid Email",
+        "invalidEmailDesc": "Please enter a valid email address.",
+        "successToastTitle": "Success!",
+        "successToastDesc": "You've been added to the waitlist.",
+        "errorTitle": "Error",
+        "errorDesc": "Something went wrong. Please try again.",
+        "ratings": {
+            "1": "We'll do better!",
+            "2": "Thanks for the feedback!",
+            "3": "Good to know!",
+            "4": "Great! We're on track!",
+            "5": "Amazing! You love it! 🎉"
+        }
+    },
+    "incubation": {
+        "badge": "Backed By Innovation",
+        "title": "Incubated At",
+        "description": "We are proud to be incubated at the Hive Incubation Cell, fostering innovation and entrepreneurship",
+        "cell": "HIVE Incubation Cell",
+        "university": "Anurag University",
+        "cellDescription": "Empowering startups with resources, mentorship, and a collaborative ecosystem to transform innovative ideas into successful ventures."
+    },
+    "submit": {
+        "title": "Submit Your Challenge",
+        "subtitle": "Let's Solve It <0>Together</0>",
+        "description": "Do you have a complex problem that needs a technological solution? We're looking for real-world challenges to tackle with our AI systems.",
+        "cta": "Submit Problem",
+        "badge": "AI-Powered Analysis",
+        "discussLabel": "What would you like to discuss?",
+        "types": {
+            "problem": "వాస్తవిక ప్రపంచ సమస్య",
+            "requirement": "సాఫ్ట్‌వేర్ & వెబ్‌సైట్ అవసరాలు",
+            "inquiry": "సాధారణ విచారణ",
+            "investor": "పెట్టుబడిదారులు మరియు మద్దతుదారులు"
+        },
+        "fields": {
+            "name": "Full Name",
+            "namePlaceholder": "Enter your name",
+            "email": "Email Address",
+            "emailPlaceholder": "your@email.com",
+            "designation": "Designation",
+            "designationPlaceholder": "Your role",
+            "organization": "Organization",
+            "organizationPlaceholder": "Company Name",
+            "message": {
+                "problem": "సమస్య ప్రకటన",
+                "requirement": "ప్రాజెక్ట్ అవసరాలు",
+                "inquiry": "మీ సందేశం",
+                "investor": "పెట్టుబడి ప్రతిపాదన",
+                "problemPlaceholder": "మీరు ఎదుర్కొంటున్న వాస్తవ ప్రపంచ సవాలును వివరంగా వివరించండి...",
+                "requirementPlaceholder": "మీ ప్రాజెక్ట్ అవసరాలు, అవసరమైన ఫీచర్లు, టైమ్‌లైన్ అంచనాలను వివరించండి...",
+                "inquiryPlaceholder": "మేము మీకు ఎలా సహాయపడగలము? మీ ప్రశ్నలు లేదా ఆలోచనలను పంచుకోండి...",
+                "investorPlaceholder": "మీ పెట్టుబడి లక్ష్యాలు, విజన్ మరియు మాతో ఎలా సహకరించాలనుకుంటున్నారో షేర్ చేయండి..."
+            }
+        },
+        "submitButton": {
+            "problem": "AI విశ్లేషణ కోసం సమర్పించండి",
+            "requirement": "అవసరాలను పంపండి",
+            "inquiry": "సందేశం పంపండి",
+            "investor": "కనెక్షన్ కోసం అభ్యర్థించండి",
+            "submitting": "సమర్పిస్తోంది..."
+        },
+        "security": "Your data is secured and processed by our AI",
+        "process": [
+            {
+                "step": "01",
+                "title": "Reach Out",
+                "description": "Share your problem, requirements, or inquiry with us"
+            },
+            {
+                "step": "02",
+                "title": "Review",
+                "description": "Our team analyzes and understands your unique needs"
+            },
+            {
+                "step": "03",
+                "title": "Respond",
+                "description": "Receive personalized solutions and actionable next steps"
+            }
+        ],
+        "toasts": {
+            "listening": "Listening... Speak now.",
+            "voiceFail": "Voice recognition failed. Please check permissions.",
+            "voiceNotSupported": "Voice recognition not supported in this browser.",
+            "problemSuccess": "సమస్య విజయవంతంగా సమర్పించబడింది! మా AI ఏజెంట్లు మీ సవాలును విశ్లేషిస్తారు.",
+            "requirementSuccess": "అవసరాలు అందాయి! మేము తగిన పరిష్కారంతో మిమ్మల్ని సంప్రదిస్తాము.",
+            "inquirySuccess": "సంప్రదించినందుకు ధన్యవాదాలు! మేము త్వరలో మీ విచారణకు ప్రతిస్పందిస్తాము.",
+            "investorSuccess": "మీ పెట్టుబడి విచారణ అందింది. మా బృందం త్వరలో మిమ్మల్ని సంప్రదిస్తుంది.",
+            "inputError": "దయచేసి మీ ఇన్పుట్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.",
+            "genericError": "సమర్పించడం విఫలమైంది. దయచేసి మళ్ళీ ప్రయత్నించండి."
+        }
+    },
+    "footer": {
+        "description": "Engineering the future of intelligent systems through deep-tech innovation and real-world impact.",
+        "product": {
+            "title": "Product",
+            "vision": "Vision",
+            "projects": "Projects",
+            "submit": "Submit Challenge",
+            "waitlist": "Join Waitlist"
+        },
+        "company": {
+            "title": "Company",
+            "about": "About Us",
+            "careers": "Careers",
+            "collab": "Collab Program",
+            "contact": "Contact"
+        },
+        "legal": {
+            "title": "Legal",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service",
+            "cookies": "Cookie Policy"
+        },
+        "copyright": "© {{year}} Siddhi Dynamics LLP. All rights reserved."
+    },
+    "meta": {
+        "home": {
+            "title": "Siddhi Dynamics | AI Solutions for Real-World Problems",
+            "description": "Deep-tech innovation firm transforming real-world challenges into scalable, <0>production-ready</0> AI solutions powered by AI, Generative AI, and Agentic Intelligence."
+        },
+        "vision": {
+            "title": "Our Vision | Siddhi Dynamics",
+            "description": "Driving human progress through technological excellence and AI innovation. Building <0>production-ready</0> systems that create lasting impact."
+        },
+        "projects": {
+            "title": "Our Products | Siddhi Dynamics",
+            "description": "Explore our portfolio of <0>production-ready</0> AI platforms transforming construction, education, property management, and personal automation."
+        },
+        "submit": {
+            "title": "Submit Your Challenge | Siddhi Dynamics",
+            "description": "Share your complex problems with us and let our AI systems find technological solutions. We convert challenges into deployable systems."
+        },
+        "portal": {
+            "title": "Collab Portal | Siddhi Dynamics",
+            "description": "Access our collaboration platform to work together on AI-powered solutions and innovative projects."
+        },
+        "default": {
+            "title": "Siddhi Dynamics | AI Solutions",
+            "description": "Engineering the future of intelligent systems through deep-tech innovation and real-world impact."
+        }
+    },
+    "eid": {
+        "headline": "ఈద్ ముబారక్ 🌙",
+        "subtitle": "ఈద్ ముబారక్!",
+        "message": "అల్లాహ్ యొక్క దివ్య ఆశీస్సులు ఈద్-ఉల్-ఫితర్ సందర్భంగా మరియు ఎల్లప్పుడూ మీకు ఆశ, విశ్వాసం మరియు సంతోషాన్ని ప్రసాదించాలని కోరుకుంటున్నాను. మీకు మరియు మీ కుటుంబ సభ్యులకు ప్రేమ మరియు శ్రేయస్సుతో కూడిన ఈద్ ముబారక్.",
+        "unity": "ఐక్యత",
+        "peace": "శాంతి",
+        "faith": "విశ్వాసం",
+        "gratitude": "కృతజ్ఞత",
+        "joy": "సంతోషం",
+        "hope": "ఆశ",
+        "sendBlessings": "ఈద్ శుభాకాంక్షలు పంపండి",
+        "eidMubarak": "ఈద్-ఉల్-ఫితర్ ముబారక్! 🌟"
+    }
+}
